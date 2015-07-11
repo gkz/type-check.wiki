@@ -1,0 +1,1 @@
+- TypeScript definitions: https://github.com/borisyankov/DefinitelyTyped/tree/master/type-check
